@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Pan-Yucatan Airborne LiDAR Maya Discoveries (NC-1 to NC-6)</name>
+    <description>Exact WGS84 coordinates from NASA G-LiHT 2013 &amp; Britton 2026 OpenTopography 0.33m LiDAR.</description>
+    <Folder>
+      <name>6 Unmapped Maya Complexes (NC-1 to NC-6)</name>
+      <Placemark>
+        <name>NC-1: Twin-Pyramid Rectangular Acropolis &amp; Courtyard (a G-LiHT strip)</name>
+        <description>17 mounds (8 rectangular, 4/4 plaza quadrants), twin +4.9m &amp; +4.8m pyramids, 979 m² leveled plaza under 16.2m closed forest canopy. in the surrounding region.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NC-1b: Companion 10-Mound Platform Complex (a G-LiHT strip)</name>
+        <description>10 mounds (+6.1m &amp; +4.1m relief) under 15.6m closed forest canopy, in the surrounding region.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NC-2: 8.5 m Monumental Flat-Topped Pyramid &amp; Terraced Plaza (a G-LiHT strip)</name>
+        <description>#1 Grammar Score (68.01); 9 mounds (4/4 quadrants), +8.5m square-based pyramid (+24.7m hilltop prominence) + 4.0m secondary mound under 14.2m closed forest canopy. in the surrounding region.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NC-3: Hilltop Square Temple-Platform &amp; Courtyard (a G-LiHT strip)</name>
+        <description>10 mounds (4/4 quadrants), +5.6m summit temple + +3.8m flanking mound + 476 m² leveled hilltop plaza under 12.2m canopy. in the surrounding region.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NC-4: Ultra-Remote Orthogonal Platform &amp; Courtyard (a G-LiHT strip)</name>
+        <description>11 mounds (5 crisp rectangles, 4/4 quadrants), +3.4m &amp; +2.7m platforms around a 302 m² leveled courtyard under 15.4m canopy. in the surrounding region.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NC-5: Rectangular Platform &amp; L-Shaped Courtyard Complex (a G-LiHT strip)</name>
+        <description>12 mounds (4/4 quadrants), +4.3m &amp; +3.7m platforms + L-shaped range buildings around a 454 m² leveled plaza under 12.1m canopy. in the surrounding region.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NC-6 (Candidate C): 40x40 m Rimmed Square Platform (a G-LiHT strip)</name>
+        <description>40x40 m raised square platform (+2.2m relief) inside a 650x300 m Maya settlement complex under 6-19m forest canopy, nearby of rural dirt road. in the surrounding region.in the surrounding region.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NC-6 West: 140x110 m Western Acropolis &amp; L-Plaza (a G-LiHT strip)</name>
+        <description>Western Acropolis (+3.6m mounds) nearby of the 40x40m square platform on a G-LiHT strip.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Earlier Comparison Sites (Candidate E, D, A, B)</name>
+      <Placemark>
+        <name>Candidate E: Chakanbakan Suburban Courtyard &amp; Causeways (a G-LiHT strip)</name>
+        <description>Known Chakanbakan periphery (in the surrounding region.in the surrounding region. 4-mound enclosed courtyard (+6.4m relief) under 14-21m canopy.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Candidate D: Calakmul Hinterland Settlement (a G-LiHT strip)</name>
+        <description>Known Calakmul Biosphere landscape (in the surrounding region.in the surrounding region.</description>
+        <Point><coordinates>[location removed]</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
